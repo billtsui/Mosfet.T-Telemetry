@@ -1,0 +1,11 @@
+@Mosfet.T_Telemetry.BgService_HostAddress = http://localhost:5258
+
+GET {{Mosfet.T_Telemetry.BgService_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Mosfet.T_Telemetry.BgService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Mosfet.T-Telemetry.View/Mosfet.T-Telemetry.View.csproj" />
+  <Project Path="Mosfet.T-Telemetry.Api/Mosfet.T-Telemetry.Api.csproj" />
+  <Project Path="Mosfet.T-Telemetry.Lib/Mosfet.T-Telemetry.Lib.csproj" />
+  <Project Path="Mosfet.T-Telemetry.BgService/Mosfet.T-Telemetry.BgService.csproj" />
+</Solution>

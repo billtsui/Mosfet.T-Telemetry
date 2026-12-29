@@ -1,0 +1,6 @@
+@Mosfet.T_Telemetry.Api_HostAddress = http://localhost:5255
+
+GET {{Mosfet.T_Telemetry.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
